@@ -8,15 +8,11 @@ I'm Software Engineer with over four years of front-end experience, I build resp
 
 ## My best projects
 
+#### Nexo AI ➜ [Repository](https://github.com/piotrmaliga-git/nexo-ai)
+
 #### Phishing Email Analyzer - Master's work ➜ [Repository](https://github.com/piotrmaliga-git/master-work)
 
 #### [Pokepedia (Not finished)](https://pokepedia-vue-dev.vercel.app/) ➜ [Repository](https://github.com/piotrmaliga-git/pokepedia)
-
-#### [Temperature Converter (°C - °F)](https://piotrmaliga-git.github.io/Temperature-Converter--Celsius-Fahrenheit/) ➜ [Repository](https://github.com/piotrmaliga-git/Temperature-Converter--Celsius-Fahrenheit)
-
-#### [My Best Photos (Masonry grid)](https://piotrmaliga-git.github.io/My-Best-Photos--Masonry-grid/) ➜ [Repository](https://github.com/piotrmaliga-git/My-Best-Photos--Masonry-grid)
-
-#### [Poznaj Linuxa! (Linux website)](https://piotrmaliga-git.github.io/Poznaj-Linuxa--Linux-website/) ➜ [Repository](https://github.com/piotrmaliga-git/Poznaj-Linuxa--Linux-website)
 
 ## My development tool belt
 
