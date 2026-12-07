@@ -8,7 +8,7 @@ I'm Software Engineer with over four years of front-end experience, I build resp
 
 ## My best projects
 
-#### Phishing Email Analyzer - Master's work (Currently working on) ➜ [Repository](https://github.com/piotrmaliga-git/master-work)
+#### Phishing Email Analyzer - Master's work ➜ [Repository](https://github.com/piotrmaliga-git/master-work)
 
 #### [Pokepedia (Not finished)](https://pokepedia-vue-dev.vercel.app/) ➜ [Repository](https://github.com/piotrmaliga-git/pokepedia)
 
