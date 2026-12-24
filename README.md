@@ -10,9 +10,9 @@ I'm Software Engineer with over four years of front-end experience, I build resp
 
 #### Phishing Email Analyzer - Master's work ➜ [Repository](https://github.com/piotrmaliga-git/master-work)
 
-#### [Nexo AI (https://nexo-ai-pjm.vercel.app)] ➜ [Repository](https://github.com/piotrmaliga-git/nexo-ai)
+#### [Nexo AI](https://nexo-ai-pjm.vercel.app) ➜ [Repository](https://github.com/piotrmaliga-git/nexo-ai)
 
-#### [Pokepedia (https://pokepedia-pjm.vercel.app)] ➜ [Repository](https://github.com/piotrmaliga-git/pokepedia)
+#### [Pokepedia](https://pokepedia-pjm.vercel.app) ➜ [Repository](https://github.com/piotrmaliga-git/pokepedia)
 
 ## My development tool belt
 
